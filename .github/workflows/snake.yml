@@ -24,11 +24,34 @@ jobs:
             dist/github-contribution-grid-snake.svg?color_snake=#0f766e&color_dots=#ebedf0,#ccfbf1,#5eead4,#14b8a6,#0f766e
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#2dd4bf&color_dots=#161b22,#134e4a,#0f766e,#14b8a6,#5eead4
 
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-          commit_message: Update snake animations
+      # Publish through the REST API instead of git push: this repository
+      # uses the SHA-256 object format, which git-push based publishers
+      # (e.g. ghaction-github-pages) cannot push to.
+      - name: Publish to output branch
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+
+          if ! gh api "repos/$REPO/branches/output" >/dev/null 2>&1; then
+            main_sha=$(gh api "repos/$REPO/git/ref/heads/main" --jq .object.sha)
+            gh api -X POST "repos/$REPO/git/refs" \
+              -f ref="refs/heads/output" -f sha="$main_sha" >/dev/null
+            echo "Created output branch from $main_sha"
+          fi
+
+          for file in dist/*.svg; do
+            name=$(basename "$file")
+            base64 -w0 "$file" > /tmp/content.b64
+            sha=$(gh api "repos/$REPO/contents/$name?ref=output" --jq .sha 2>/dev/null || true)
+            jq -n \
+              --arg message "Update snake animations" \
+              --rawfile content /tmp/content.b64 \
+              --arg branch "output" \
+              --arg sha "$sha" \
+              '{message: $message, content: ($content | rtrimstr("\n")), branch: $branch}
+               + (if $sha == "" then {} else {sha: $sha} end)' > /tmp/payload.json
+            gh api -X PUT "repos/$REPO/contents/$name" --input /tmp/payload.json >/dev/null
+            echo "Published $name to output branch"
+          done
