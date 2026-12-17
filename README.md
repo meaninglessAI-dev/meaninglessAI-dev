@@ -18,6 +18,16 @@
   </a>
 </p>
 
+<p align="center"><sub>CONTRIBUTION ACTIVITY</sub></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meaninglessAI-dev/meaninglessAI-dev/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meaninglessAI-dev/meaninglessAI-dev/output/github-contribution-grid-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/meaninglessAI-dev/meaninglessAI-dev/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake eating the GitHub contribution graph, regenerated daily"/>
+  </picture>
+</p>
+
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Your model. Your data. Your approval. Next: BizBoard, the business counterpart to Aboard Agent."/>
 </p>
