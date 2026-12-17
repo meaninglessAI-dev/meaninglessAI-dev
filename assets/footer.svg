@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="Get your life aboard. Your model, your data, your approval.">
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset=".5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+      <animate attributeName="x1" values="-1;0;-1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2;0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <path d="M-40 62 Q 160 30 360 58 T 760 58 T 1240 54 L1240 96 L-40 96 Z" fill="url(#wave)" opacity=".85">
+    <animateTransform attributeName="transform" type="translate" values="-24 0; 24 0; -24 0" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <text x="600" y="40" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#94a3b8">⚓ Get your life aboard — your model · your data · your approval</text>
+</svg>
