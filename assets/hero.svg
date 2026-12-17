@@ -1,112 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="meaninglessAI — AI agent developer. The name is meaningless. The agents are not.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="meaninglessAI — AI agent developer. I build self-hostable AI agents with memory, connectors, and human approval built in, on any model you choose.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#050816"/>
-      <stop offset=".55" stop-color="#0b1226"/>
-      <stop offset="1" stop-color="#131a33"/>
+      <stop offset="0" stop-color="#0a0a0b"/>
+      <stop offset="1" stop-color="#101012"/>
     </linearGradient>
-    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset=".5" stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#f472b6"/>
-      <animate attributeName="x1" values="-1;0;-1" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="0;2;0" dur="7s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity=".0"/>
-      <stop offset=".5" stop-color="#22d3ee" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#a78bfa" stop-opacity=".0"/>
-    </linearGradient>
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.6" fill="#38bdf8" opacity=".14"/>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
     </pattern>
     <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="46"/>
+      <feGaussianBlur stdDeviation="60"/>
     </filter>
-    <clipPath id="termClip">
-      <rect x="720" y="56" width="416" height="268" rx="16"/>
-    </clipPath>
-    <clipPath id="codeClip">
-      <rect x="740" y="92" width="0" height="220">
-        <animate attributeName="width" from="0" to="384" dur="2.6s" begin=".4s" fill="freeze"/>
-      </rect>
-    </clipPath>
+    <clipPath id="frame"><rect width="1200" height="420" rx="20"/></clipPath>
   </defs>
 
-  <rect width="1200" height="380" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="380" rx="24" fill="url(#dots)"/>
-  <circle cx="1060" cy="24" r="180" fill="#7c3aed" opacity=".28" filter="url(#blur)">
-    <animate attributeName="opacity" values=".18;.34;.18" dur="6s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="110" cy="356" r="160" fill="#0891b2" opacity=".22" filter="url(#blur)">
-    <animate attributeName="opacity" values=".14;.28;.14" dur="7s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- neural constellation -->
-  <g stroke="#38bdf8" stroke-opacity=".35" stroke-width="1.4">
-    <line x1="648" y1="70" x2="706" y2="118"/>
-    <line x1="706" y1="118" x2="664" y2="178"/>
-    <line x1="664" y1="178" x2="640" y2="250"/>
-    <line x1="648" y1="70" x2="664" y2="178"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <rect width="1200" height="420" fill="url(#grid)"/>
+    <circle cx="1080" cy="-40" r="220" fill="#2dd4bf" opacity=".07" filter="url(#blur)"/>
+    <rect x="0" y="0" width="1200" height="1" fill="#26262a"/>
   </g>
-  <g fill="#22d3ee">
-    <circle cx="648" cy="70" r="5"><animate attributeName="r" values="4;7;4" dur="2.8s" repeatCount="indefinite"/></circle>
-    <circle cx="706" cy="118" r="4" fill="#a78bfa"><animate attributeName="r" values="3;6;3" dur="3.4s" repeatCount="indefinite"/></circle>
-    <circle cx="664" cy="178" r="5"><animate attributeName="r" values="4;7;4" dur="3.1s" repeatCount="indefinite"/></circle>
-    <circle cx="640" cy="250" r="4" fill="#f472b6"><animate attributeName="r" values="3;6;3" dur="2.6s" repeatCount="indefinite"/></circle>
-  </g>
+  <rect width="1200" height="420" rx="20" fill="none" stroke="#26262a"/>
 
-  <!-- left: identity -->
-  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-    <rect x="64" y="46" width="318" height="36" rx="18" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".45"/>
-    <circle cx="90" cy="64" r="6" fill="#34d399">
-      <animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/>
+  <g font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <!-- top bar -->
+    <text x="64" y="58" font-family="ui-monospace, 'SF Mono', Consolas, monospace" font-size="12" letter-spacing="3" fill="#71717a">MEANINGLESSAI</text>
+    <rect x="1012" y="38" width="124" height="30" rx="15" fill="none" stroke="#2e2e33"/>
+    <circle cx="1034" cy="53" r="4" fill="#2dd4bf">
+      <animate attributeName="opacity" values="1;.3;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="108" y="70" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="14" letter-spacing="3" fill="#a5f3fc">AI AGENT DEVELOPER</text>
+    <text x="1048" y="58" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="2" fill="#a1a1aa">OPEN SOURCE</text>
 
-    <text x="64" y="126" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="18" fill="#22d3ee">$ whoami</text>
-    <text x="60" y="188" font-size="74" font-weight="800" letter-spacing="-1" fill="url(#nameGrad)">meaninglessAI</text>
-    <text x="64" y="228" font-size="27" font-weight="600" fill="#e2e8f0">The name is meaningless. The agents are not.</text>
-    <text x="64" y="260" font-size="17" fill="#94a3b8">Self-hostable AI agents — any model, your data, your approval.</text>
+    <!-- identity -->
+    <rect x="64" y="104" width="36" height="2" fill="#2dd4bf"/>
+    <text x="114" y="110" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="4" fill="#2dd4bf">AI AGENT DEVELOPER</text>
+    <text x="62" y="182" font-size="76" font-weight="700" letter-spacing="-2.5" fill="#fafafa">meaningless<tspan fill="#2dd4bf">AI</tspan></text>
+    <text x="64" y="228" font-size="21" fill="#a1a1aa">I build self-hostable AI agents with memory, connectors,</text>
+    <text x="64" y="258" font-size="21" fill="#a1a1aa">and human approval built in — on any model you choose.</text>
 
-    <g font-size="14" font-weight="600" fill="#cbd5e1" text-anchor="middle">
-      <rect x="64" y="284" width="132" height="38" rx="19" fill="#111c38" stroke="#334155"/>
-      <text x="130" y="308">Agent loops</text>
-      <rect x="210" y="284" width="132" height="38" rx="19" fill="#111c38" stroke="#334155"/>
-      <text x="276" y="308">Tool calling</text>
-      <rect x="356" y="284" width="112" height="38" rx="19" fill="#111c38" stroke="#334155"/>
-      <text x="412" y="308">Memory</text>
-      <rect x="482" y="284" width="132" height="38" rx="19" fill="#111c38" stroke="#334155"/>
-      <text x="548" y="308">Connectors</text>
+    <!-- proof stats -->
+    <line x1="64" y1="300" x2="640" y2="300" stroke="#26262a"/>
+    <g>
+      <text x="64" y="340" font-size="30" font-weight="650" fill="#fafafa">3</text>
+      <text x="64" y="364" font-size="13" fill="#71717a">LLM wire formats, one core</text>
+      <line x1="268" y1="316" x2="268" y2="364" stroke="#26262a"/>
+      <text x="292" y="340" font-size="30" font-weight="650" fill="#fafafa">90</text>
+      <text x="292" y="364" font-size="13" fill="#71717a">tests passing</text>
+      <line x1="452" y1="316" x2="452" y2="364" stroke="#26262a"/>
+      <text x="476" y="340" font-size="30" font-weight="650" fill="#fafafa">29/29</text>
+      <text x="476" y="364" font-size="13" fill="#71717a">roadmap issues closed</text>
+    </g>
+
+    <!-- product panel -->
+    <g>
+      <rect x="724" y="96" width="412" height="268" rx="14" fill="#111113" stroke="#26262a"/>
+      <line x1="724" y1="140" x2="1136" y2="140" stroke="#26262a"/>
+      <circle cx="750" cy="118" r="5" fill="#3f3f46"/>
+      <circle cx="770" cy="118" r="5" fill="#3f3f46"/>
+      <circle cx="790" cy="118" r="5" fill="#3f3f46"/>
+      <text x="816" y="123" font-size="13" font-weight="600" fill="#d4d4d8">Aboard</text>
+      <text x="868" y="123" font-size="13" fill="#71717a">/ Today</text>
+
+      <g font-size="13">
+        <circle cx="756" cy="172" r="4" fill="#2dd4bf"/>
+        <text x="776" y="177" fill="#d4d4d8">Calendar synced</text>
+        <text x="1104" y="177" text-anchor="end" fill="#52525b">Google</text>
+        <line x1="748" y1="194" x2="1112" y2="194" stroke="#1d1d20"/>
+
+        <circle cx="756" cy="216" r="4" fill="#2dd4bf"/>
+        <text x="776" y="221" fill="#d4d4d8">Inbox highlights ready</text>
+        <text x="1104" y="221" text-anchor="end" fill="#52525b">Gmail</text>
+        <line x1="748" y1="238" x2="1112" y2="238" stroke="#1d1d20"/>
+
+        <circle cx="756" cy="260" r="4" fill="#f59e0b"/>
+        <text x="776" y="265" fill="#d4d4d8">1 action awaiting approval</text>
+        <text x="1104" y="265" text-anchor="end" fill="#52525b">Review</text>
+      </g>
+
+      <rect x="748" y="292" width="364" height="46" rx="23" fill="#0a0a0b" stroke="#26262a"/>
+      <text x="776" y="321" font-size="14" fill="#52525b">Ask Aboard…</text>
+      <g fill="#2dd4bf">
+        <circle cx="1064" cy="315" r="3.5"><animate attributeName="opacity" values=".2;1;.2" dur="1.6s" repeatCount="indefinite"/></circle>
+        <circle cx="1078" cy="315" r="3.5"><animate attributeName="opacity" values=".2;1;.2" dur="1.6s" begin=".25s" repeatCount="indefinite"/></circle>
+        <circle cx="1092" cy="315" r="3.5"><animate attributeName="opacity" values=".2;1;.2" dur="1.6s" begin=".5s" repeatCount="indefinite"/></circle>
+      </g>
     </g>
   </g>
-
-  <!-- right: terminal -->
-  <g clip-path="url(#termClip)">
-    <rect x="720" y="56" width="416" height="268" fill="#020617" fill-opacity=".92"/>
-    <rect x="720" y="56" width="416" height="2" fill="#22d3ee" opacity=".35">
-      <animate attributeName="y" values="56;322;56" dur="7s" repeatCount="indefinite"/>
-    </rect>
-  </g>
-  <rect x="720" y="56" width="416" height="268" rx="16" fill="none" stroke="#334155" stroke-width="1.5"/>
-  <circle cx="748" cy="82" r="7" fill="#ef4444"/>
-  <circle cx="772" cy="82" r="7" fill="#f59e0b"/>
-  <circle cx="796" cy="82" r="7" fill="#10b981"/>
-  <text x="824" y="88" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#64748b">aboard — agent.py</text>
-  <line x1="720" y1="104" x2="1136" y2="104" stroke="#1e293b"/>
-
-  <g clip-path="url(#codeClip)" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="16.5">
-    <text x="748" y="142" fill="#e2e8f0"><tspan fill="#c084fc">agent</tspan> = Aboard(model=<tspan fill="#4ade80">"any"</tspan>)</text>
-    <text x="748" y="180" fill="#e2e8f0">agent.memory.load(<tspan fill="#4ade80">"MEMORY.md"</tspan>)</text>
-    <text x="748" y="218" fill="#e2e8f0">agent.tools.register(calendar, gmail)</text>
-    <text x="748" y="256" fill="#e2e8f0"><tspan fill="#c084fc">await</tspan> agent.run(approval=<tspan fill="#4ade80">"human"</tspan>)</text>
-    <text x="748" y="294" fill="#64748b">// get your life aboard</text>
-  </g>
-  <rect x="1006" y="280" width="10" height="20" fill="#22d3ee">
-    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
-  </rect>
-
-  <path d="M-40 356 Q 160 322 360 352 T 760 352 T 1240 348 L1240 380 L-40 380 Z" fill="url(#wave)">
-    <animateTransform attributeName="transform" type="translate" values="-26 0; 26 0; -26 0" dur="9s" repeatCount="indefinite"/>
-  </path>
 </svg>

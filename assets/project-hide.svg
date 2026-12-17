@@ -1,31 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Hide museAI Avatar — a minimal Tampermonkey userscript. Minimal interface, nothing else touched.">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#12081f"/>
-      <stop offset=".6" stop-color="#1e1033"/>
-      <stop offset="1" stop-color="#0b1226"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Project: Hide museAI Avatar. A minimal Tampermonkey userscript for a cleaner Muse web interface. JavaScript.">
+  <rect width="1200" height="190" rx="20" fill="#0a0a0b"/>
+  <rect width="1200" height="190" rx="20" fill="none" stroke="#26262a"/>
 
-  <rect width="1200" height="150" rx="22" fill="url(#bg)"/>
-  <rect x="0" y="0" width="8" height="150" fill="#f472b6"/>
+  <g font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="54" font-family="ui-monospace, Consolas, monospace" font-size="11.5" letter-spacing="3" fill="#71717a">PROJECT — 02</text>
+    <text x="1100" y="62" font-size="26" fill="#2dd4bf">↗</text>
 
-  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-    <text x="48" y="72" font-size="40">🙈</text>
-    <text x="112" y="70" font-size="34" font-weight="800" letter-spacing="1" fill="#f9a8d4">HIDE MUSEAI AVATAR</text>
-    <text x="114" y="102" font-size="17" fill="#cbd5e1">A minimal Tampermonkey userscript. Minimal interface, nothing else touched.</text>
-    <g font-size="13.5" font-weight="700" text-anchor="middle">
-      <rect x="114" y="114" width="118" height="0" fill="none"/>
+    <text x="64" y="104" font-size="34" font-weight="650" letter-spacing="-0.5" fill="#fafafa">Hide museAI Avatar</text>
+    <text x="64" y="136" font-size="17" fill="#a1a1aa">A minimal Tampermonkey userscript for a cleaner Muse web interface.</text>
+    <text x="64" y="166" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="2" fill="#71717a">JAVASCRIPT · TAMPERMONKEY</text>
+
+    <!-- eye-off mark -->
+    <g fill="none" stroke="#a1a1aa" stroke-width="2.5" stroke-linecap="round">
+      <path d="M972 95 Q1032 48 1092 95 Q1032 142 972 95 Z"/>
+      <circle cx="1032" cy="95" r="17"/>
+      <line x1="986" y1="132" x2="1078" y2="58" stroke="#2dd4bf" stroke-dasharray="118" stroke-dashoffset="118">
+        <animate attributeName="stroke-dashoffset" values="118;0;0;118" keyTimes="0;.35;.8;1" dur="5s" repeatCount="indefinite"/>
+      </line>
     </g>
-  </g>
-
-  <!-- avatar with animated slash -->
-  <g>
-    <circle cx="1058" cy="75" r="42" fill="#2e1065" stroke="#a78bfa" stroke-width="2"/>
-    <circle cx="1058" cy="62" r="15" fill="#c4b5fd"/>
-    <path d="M1028 104 Q1058 82 1088 104 L1088 117 L1028 117 Z" fill="#c4b5fd"/>
-    <line x1="1022" y1="112" x2="1094" y2="38" stroke="#f472b6" stroke-width="7" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104">
-      <animate attributeName="stroke-dashoffset" values="104;0;0;104" keyTimes="0;.35;.8;1" dur="4s" repeatCount="indefinite"/>
-    </line>
   </g>
 </svg>
